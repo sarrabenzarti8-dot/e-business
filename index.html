@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le E-Business</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 15px;
+        }
+        
+        .hero-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color: #764ba2;
+            font-size: 1.8em;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .definition {
+            background: #f8f9ff;
+            padding: 25px;
+            border-left: 5px solid #667eea;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+        
+        .definition p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: white;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-size: 1.1em;
+        }
+        
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        tr:hover {
+            background: #f8f9ff;
+        }
+        
+        .diagram {
+            background: #f8f9ff;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 25px 0;
+            text-align: center;
+            border: 2px dashed #667eea;
+        }
+        
+        .diagram pre {
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            color: #333;
+            line-height: 1.4;
+            display: inline-block;
+            text-align: left;
+        }
+        
+        .examples {
+            margin: 25px 0;
+        }
+        
+        .example-item {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #764ba2;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .example-item:hover {
+            transform: translateX(5px);
+        }
+        
+        .example-item h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        
+        .example-item p {
+            color: #555;
+            margin: 5px 0;
+        }
+        
+        .example-item a {
+            color: #764ba2;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .example-item a:hover {
+            text-decoration: underline;
+        }
+        
+        .conclusion {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+        
+        .conclusion h2 {
+            color: white;
+            border-bottom: 2px solid white;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .conclusion p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+        
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        ul li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        ul li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📘 Le E-Business</h1>
+        
+        <div class="hero-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); height: 300px; display: flex; align-items: center; justify-content: center; color: white; font-size: 2em; font-weight: bold;">
+            E-Business : Transformer l'entreprise par le numérique
+        </div>
+        
+        <h2>🔹 Définition</h2>
+        <div class="definition">
+            <p>Le <strong>e-business</strong> (ou commerce électronique étendu) signifie utiliser <strong>Internet et les outils numériques</strong> pour faire toutes les activités d'une entreprise :</p>
+            <ul>
+                <li>🛒 vendre</li>
+                <li>📦 livrer</li>
+                <li>🧾 gérer les clients</li>
+                <li>🖥️ organiser le travail</li>
+                <li>📈 analyser les données...</li>
+            </ul>
+            <p style="margin-top: 15px;">Ce n'est <strong>pas seulement vendre en ligne</strong> (e-commerce), c'est <strong>tout le fonctionnement de l'entreprise</strong> qui passe par le numérique.</p>
+        </div>
+        
+        <h2>🔁 Différence entre E-commerce et E-business</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>🛍️ E-commerce</th>
+                    <th>🧠 E-business</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Vendre des produits ou services sur Internet.</td>
+                    <td>Gérer <strong>toute l'entreprise</strong> avec les outils numériques.</td>
+                </tr>
+                <tr>
+                    <td>Partie du e-business.</td>
+                    <td>Concept plus large.</td>
+                </tr>
+                <tr>
+                    <td>Ex : Acheter sur Mytek.</td>
+                    <td>Ex : Mytek gère aussi le stock, la livraison, la relation client via le numérique.</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="diagram">
+            <pre>
+[ E-BUSINESS ]
+_____________________________________
+|                                   |
+|  Gestion de l'entreprise          |
+|  (logistique, RH, CRM, finances)  |
+|___________________________________|
+|                                   |
+|     [ E-COMMERCE ]                |
+|     (Vente en ligne)              |
+|___________________________________|
+            </pre>
+        </div>
+        
+        <h2>🧱 Les 5 Principes du E-Business</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Principe</th>
+                    <th>Explication simple</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>🌐 Digitalisation</td>
+                    <td>On remplace le papier par des outils numériques.</td>
+                </tr>
+                <tr>
+                    <td>⚙️ Automatisation</td>
+                    <td>Les tâches répétitives sont faites par des logiciels.</td>
+                </tr>
+                <tr>
+                    <td>🔗 Intégration</td>
+                    <td>Tous les services de l'entreprise sont connectés.</td>
+                </tr>
+                <tr>
+                    <td>⏱ Accessibilité</td>
+                    <td>On peut vendre ou travailler à tout moment, à distance.</td>
+                </tr>
+                <tr>
+                    <td>📊 Personnalisation</td>
+                    <td>Les offres sont adaptées aux clients grâce aux données.</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h2>🇹🇳 Exemples Tunisiens de E-Business</h2>
+        <div class="examples">
+            <div class="example-item">
+                <h3>🖥️ 1. Mytek - Vente en ligne d'électronique</h3>
+                <p>📱💻 Vente de produits tech via Internet + livraison</p>
+                <p>🌍 Site : <a href="http://www.mytek.tn" target="_blank">www.mytek.tn</a></p>
+            </div>
+            
+            <div class="example-item">
+                <h3>👗 2. Dabchy - Mode en ligne</h3>
+                <p>🧥👠 Vêtements d'occasion/neuf en ligne</p>
+                <p>🚚 Livraison partout en Tunisie</p>
+            </div>
+            
+            <div class="example-item">
+                <h3>🛋️ 3. Baity.tn - Meubles & décoration</h3>
+                <p>🪑 Décoration, mobilier 100 % en ligne</p>
+                <p>🛠️ Travaille avec des artisans tunisiens</p>
+            </div>
+            
+            <div class="example-item">
+                <h3>🎮 4. DigitalMania - Jeux vidéo</h3>
+                <p>🎮 Développement de jeux 100 % numériques</p>
+                <p>🌍 Exportation à l'international</p>
+            </div>
+        </div>
+        
+        <h2>📦 Types de E-Business</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Type</th>
+                    <th>Signification</th>
+                    <th>Exemple</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>B2B</td>
+                    <td>Business to Business</td>
+                    <td>Alibaba, entreprises tunisiennes tech</td>
+                </tr>
+                <tr>
+                    <td>B2C</td>
+                    <td>Business to Consumer</td>
+                    <td>Mytek, Baity.tn</td>
+                </tr>
+                <tr>
+                    <td>C2C</td>
+                    <td>Consumer to Consumer</td>
+                    <td>Dabchy, Vinted</td>
+                </tr>
+                <tr>
+                    <td>B2E</td>
+                    <td>Business to Employee</td>
+                    <td>Portails RH d'entreprise</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="conclusion">
+            <h2>✅ Conclusion</h2>
+            <p>🔹 Le <strong>e-business</strong> permet à une entreprise d'utiliser <strong>Internet pour tout faire</strong> : vendre, communiquer, gérer, livrer, etc.</p>
+            <p>🔹 En Tunisie, des entreprises comme <strong>Mytek</strong>, <strong>Dabchy</strong>, <strong>Baity.tn</strong> ou <strong>DigitalMania</strong> montrent comment le numérique transforme le commerce.</p>
+            <p>🔹 Le e-business <strong>simplifie la vie des clients</strong> et <strong>rend les entreprises plus efficaces</strong>.</p>
+        </div>
+    </div>
+</body>
+</html>
